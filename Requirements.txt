@@ -1,0 +1,36 @@
+# ---------- Core UI ----------
+streamlit==1.38.0
+
+# ---------- Audio Input (YouTube + local files) ----------
+yt-dlp==2024.8.6
+pydub==0.25.1
+ffmpeg-python==0.2.0
+
+# ---------- Local Transcription (Whisper) ----------
+openai-whisper==20231117
+torch==2.4.0
+torchaudio==2.4.0
+
+# ---------- Translation (Hindi -> English) ----------
+deep-translator==1.11.4
+
+# ---------- LangChain (LCEL pipeline) ----------
+langchain==0.3.1
+langchain-core==0.3.6
+langchain-community==0.3.1
+langchain-mistralai==0.2.0
+langchain-huggingface==0.1.0
+
+# ---------- RAG: Vector Store + Embeddings ----------
+chromadb==0.5.5
+sentence-transformers==3.1.1
+
+# ---------- PDF / TXT Export ----------
+reportlab==4.2.2
+fpdf2==2.7.9
+
+# ---------- Utilities ----------
+python-dotenv==1.0.1
+tiktoken==0.7.0
+numpy==1.26.4
+requests==2.32.3
